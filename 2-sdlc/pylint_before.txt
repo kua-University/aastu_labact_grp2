@@ -1,0 +1,10 @@
+************* Module messy
+2-sdlc\messy.py:4:0: C0304: Final newline missing (missing-final-newline)
+2-sdlc\messy.py:1:0: C0114: Missing module docstring (missing-module-docstring)
+2-sdlc\messy.py:2:0: C0116: Missing function or method docstring (missing-function-docstring)
+2-sdlc\messy.py:2:0: C0103: Function name "sayHello" doesn't conform to snake_case naming style (invalid-name)
+2-sdlc\messy.py:1:0: W0611: Unused import os (unused-import)
+
+-----------------------------------------------------------------------------------------------------
+Your code has been rated at 0.00/10 (previous run: 0.00/10, +0.00) -- below fail-under threshold (10)
+
